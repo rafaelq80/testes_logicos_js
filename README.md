@@ -9,7 +9,7 @@
 
 <br />
 Este repositório reúne a resolução detalhada de exercícios comuns em testes técnicos aplicados em processos seletivos para contratação de pessoas desenvolvedoras Júnior, utilizando JavaScript e TypeScript.
-O objetivo é apresentar **soluções comentadas**, simples e diretas, que ajudam no entendimento da lógica por trás de cada problema.
+O objetivo é apresentar soluções comentadas, simples e diretas, que ajudam no entendimento da lógica por trás de cada problema.
 <br />
 
 ## **📌 Objetivo do Repositório**
